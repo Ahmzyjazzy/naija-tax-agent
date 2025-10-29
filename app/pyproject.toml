@@ -1,5 +1,5 @@
 [project]
-name = "naija-tax-agent-demo"
+name = "naija-tax"
 version = "0.1.0"
 description = "Nigeria Tax Agent Demo Application"
 authors = [
@@ -23,4 +23,4 @@ pythonpath = "."
 asyncio_default_fixture_loop_scope = "function"
 
 [tool.hatch.build.targets.wheel]
-packages = ["app","frontend"]
+packages = ["naija-tax"]

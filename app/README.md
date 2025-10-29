@@ -32,7 +32,7 @@ There are several make commands available for development:
 
 ```bash
 # Start the API server
-uv run adk api_server app --allow_origins="*"
+uv run adk api_server naija-tax --allow_origins="*"
 
 # Launch the playground interface
 uv run adk web --port 8501

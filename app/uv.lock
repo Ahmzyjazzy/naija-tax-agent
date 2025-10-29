@@ -1170,7 +1170,7 @@ wheels = [
 ]
 
 [[package]]
-name = "naija-tax-agent-demo"
+name = "naija-tax"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
