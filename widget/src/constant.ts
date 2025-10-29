@@ -1,0 +1,1 @@
+export const FRONTEND_APP_URL = import.meta.env.VITE_FRONTEND_APP_URL
